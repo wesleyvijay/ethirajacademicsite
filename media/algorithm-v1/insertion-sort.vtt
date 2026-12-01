@@ -1,0 +1,28 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.000
+Read the input. Arrange the values from smallest to largest.
+
+00:00:04.000 --> 00:00:08.000
+Make room for the key. Copy 7 one position to the right. The insertion key is held separately.
+
+00:00:08.000 --> 00:00:12.000
+Insert the key. Put 2 at index 0. The prefix considered so far is sorted.
+
+00:00:12.000 --> 00:00:16.000
+Make room for the key. Copy 7 one position to the right. The insertion key is held separately.
+
+00:00:16.000 --> 00:00:20.000
+Insert the key. Put 5 at index 1. The prefix considered so far is sorted.
+
+00:00:20.000 --> 00:00:24.000
+Make room for the key. Copy 7 one position to the right. The insertion key is held separately.
+
+00:00:24.000 --> 00:00:28.000
+Make room for the key. Copy 5 one position to the right. The insertion key is held separately.
+
+00:00:28.000 --> 00:00:32.000
+Insert the key. Put 3 at index 1. The prefix considered so far is sorted.
+
+00:00:32.000 --> 00:00:36.000
+Read the sorted output. The final list is [2, 3, 5, 7].

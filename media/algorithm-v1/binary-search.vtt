@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.000
+Read the input. Start with values in ascending order. Look for 23.
+
+00:00:04.000 --> 00:00:08.000
+Inspect index 3. Bounds 0 to 6. Compare 17 with 23. Continue in the right half.
+
+00:00:08.000 --> 00:00:12.000
+Inspect index 5. Bounds 4 to 6. Compare 31 with 23. Continue in the left half.
+
+00:00:12.000 --> 00:00:16.000
+Inspect index 4. Bounds 4 to 4. Compare 23 with 23. The values match.
+
+00:00:16.000 --> 00:00:20.000
+Return index 4. The target 23 is at zero-based index 4.

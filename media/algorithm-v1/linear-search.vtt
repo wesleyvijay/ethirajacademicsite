@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.000
+Read the input. Look for 8, starting at the first element.
+
+00:00:04.000 --> 00:00:08.000
+Inspect index 0. Compare 14 with 8. Move one position to the right.
+
+00:00:08.000 --> 00:00:12.000
+Inspect index 1. Compare 9 with 8. Move one position to the right.
+
+00:00:12.000 --> 00:00:16.000
+Inspect index 2. Compare 26 with 8. Move one position to the right.
+
+00:00:16.000 --> 00:00:20.000
+Inspect index 3. Compare 8 with 8. The values match.
+
+00:00:20.000 --> 00:00:24.000
+Return index 3. The target 8 is at zero-based index 3.

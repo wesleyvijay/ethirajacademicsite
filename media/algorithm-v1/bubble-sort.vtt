@@ -1,0 +1,37 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.000
+Read the input. Arrange the values from smallest to largest.
+
+00:00:04.000 --> 00:00:08.000
+Compare neighbours. Compare 5 with 1. They need to swap.
+
+00:00:08.000 --> 00:00:12.000
+Swap neighbours. Positions 0 and 1 now hold 1 and 5.
+
+00:00:12.000 --> 00:00:16.000
+Compare neighbours. Compare 5 with 4. They need to swap.
+
+00:00:16.000 --> 00:00:20.000
+Swap neighbours. Positions 1 and 2 now hold 4 and 5.
+
+00:00:20.000 --> 00:00:24.000
+Compare neighbours. Compare 5 with 2. They need to swap.
+
+00:00:24.000 --> 00:00:28.000
+Swap neighbours. Positions 2 and 3 now hold 2 and 5.
+
+00:00:28.000 --> 00:00:32.000
+Compare neighbours. Compare 1 with 4. Keep them in this order.
+
+00:00:32.000 --> 00:00:36.000
+Compare neighbours. Compare 4 with 2. They need to swap.
+
+00:00:36.000 --> 00:00:40.000
+Swap neighbours. Positions 1 and 2 now hold 2 and 4.
+
+00:00:40.000 --> 00:00:44.000
+Compare neighbours. Compare 1 with 2. Keep them in this order.
+
+00:00:44.000 --> 00:00:48.000
+Read the sorted output. The final list is [1, 2, 4, 5].

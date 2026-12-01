@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.000
+Start empty. Push at the right end and pop from that same end.
+
+00:00:04.000 --> 00:00:08.000
+Push 4. Add 4 to the right end.
+
+00:00:08.000 --> 00:00:12.000
+Push 8. Add 8 to the right end.
+
+00:00:12.000 --> 00:00:16.000
+Push 2. Add 2 to the right end.
+
+00:00:16.000 --> 00:00:20.000
+Pop 2. Remove the most recently added item, 2.
+
+00:00:20.000 --> 00:00:24.000
+Pop 8. Remove the most recently added item, 8.
+
+00:00:24.000 --> 00:00:28.000
+Read the final state. Removed: 2, 8. Remaining: [4].

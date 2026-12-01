@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.000
+Start empty. Enqueue at the right end and dequeue from the left.
+
+00:00:04.000 --> 00:00:08.000
+Enqueue 4. Add 4 to the right end.
+
+00:00:08.000 --> 00:00:12.000
+Enqueue 8. Add 8 to the right end.
+
+00:00:12.000 --> 00:00:16.000
+Enqueue 2. Add 2 to the right end.
+
+00:00:16.000 --> 00:00:20.000
+Dequeue 4. Remove the earliest item still in the queue, 4.
+
+00:00:20.000 --> 00:00:24.000
+Dequeue 8. Remove the earliest item still in the queue, 8.
+
+00:00:24.000 --> 00:00:28.000
+Read the final state. Removed: 4, 8. Remaining: [2].

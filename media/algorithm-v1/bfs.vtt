@@ -1,0 +1,25 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.000
+Read the directed graph. Visit by increasing edge count with a FIFO queue. Start at S and search for G.
+
+00:00:04.000 --> 00:00:08.000
+Visit S. Expand S and consider its outgoing edges. Path so far: S.
+
+00:00:08.000 --> 00:00:12.000
+Visit A. Expand A and consider its outgoing edges. Path so far: S → A.
+
+00:00:12.000 --> 00:00:16.000
+Visit B. Expand B and consider its outgoing edges. Path so far: S → B.
+
+00:00:16.000 --> 00:00:20.000
+Visit C. Expand C and consider its outgoing edges. Path so far: S → A → C.
+
+00:00:20.000 --> 00:00:24.000
+Visit D. Expand D and consider its outgoing edges. Path so far: S → A → D.
+
+00:00:24.000 --> 00:00:28.000
+Visit G. G is the goal. Path so far: S → A → C → G.
+
+00:00:28.000 --> 00:00:32.000
+Return the path. S → A → C → G · 3 edges · total weight 9.

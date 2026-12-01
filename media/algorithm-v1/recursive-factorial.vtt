@@ -1,0 +1,34 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.000
+Read the input. Find 4! using n! = n × (n − 1)! and 0! = 1.
+
+00:00:04.000 --> 00:00:08.000
+Call factorial(4). Hold 4 on the call stack and evaluate factorial(3).
+
+00:00:08.000 --> 00:00:12.000
+Call factorial(3). Hold 3 on the call stack and evaluate factorial(2).
+
+00:00:12.000 --> 00:00:16.000
+Call factorial(2). Hold 2 on the call stack and evaluate factorial(1).
+
+00:00:16.000 --> 00:00:20.000
+Call factorial(1). Hold 1 on the call stack and evaluate factorial(0).
+
+00:00:20.000 --> 00:00:24.000
+Reach the base case. 0! returns 1. This ends the descent.
+
+00:00:24.000 --> 00:00:28.000
+Return 1. 1 × 1 = 1. Pass this value back to the caller.
+
+00:00:28.000 --> 00:00:32.000
+Return 2. 2 × 1 = 2. Pass this value back to the caller.
+
+00:00:32.000 --> 00:00:36.000
+Return 6. 3 × 2 = 6. Pass this value back to the caller.
+
+00:00:36.000 --> 00:00:40.000
+Return 24. 4 × 6 = 24. Pass this value back to the caller.
+
+00:00:40.000 --> 00:00:44.000
+Read the result. factorial(4) returns 24.
